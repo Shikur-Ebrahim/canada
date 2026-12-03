@@ -8,12 +8,12 @@ const COUNTRIES = [
     name: 'Ethiopia',
     flag: '🇪🇹',
     code: '+251',
-    displayNumber: '0927 27 80 52',
-    fullInternational: '+251 927 278 052',
-    rawCallNumber: '0927278052',
-    whatsappNumber: '251927278052',
-    telegramHandleOrPhone: '+251927278052',
-    imoNumber: '251927278052',
+    displayNumber: '0932 91 20 20',
+    fullInternational: '+251 932 912 020',
+    rawCallNumber: '0932912020',
+    whatsappNumber: '251932912020',
+    telegramHandleOrPhone: '+251932912020',
+    imoNumber: '251932912020',
     tagline: 'Direct Local & International Support'
   },
   {

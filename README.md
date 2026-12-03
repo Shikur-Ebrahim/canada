@@ -5,7 +5,7 @@ A lightning-fast, high-converting, mobile-first single-page contact portal desig
 ## Features
 - **Clean White Background**: Minimal, distraction-free aesthetic with crisp typography.
 - **Country Dropdown & 1-Tap Tabs**:
-  - 🇪🇹 **Ethiopia**: `0927 27 80 52` / `+251 927 278 052`
+  - 🇪🇹 **Ethiopia**: `0932 91 20 20` / `+251 932 912 020`
   - 🇨🇦 **Canada**: `+1 (343) 306-4688`
 - **Instant Action Channels**:
   - 📞 **Direct Phone Call** (`tel:` protocol for 1-tap dial)
